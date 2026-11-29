@@ -35,7 +35,11 @@
     "geosite:whatsapp",
     "geosite:openai",
     "geosite:supercell",
-    "domain:chatgpt.com"
+    "domain:chatgpt.com",
+    "domain:grok.com",
+    "domain:*.grok.com",
+    "domain:x.ai",
+    "domain:*.x.ai"
   ],
   "ProxyIp": [
     "geoip:telegram"
