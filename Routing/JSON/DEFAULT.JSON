@@ -43,7 +43,8 @@
   ],
   "ProxyIp": [
     "geoip:telegram",
-    "104.29.154.0/24"
+    "104.29.154.0/24",
+    "104.29.155.0/24"
   ],
   "BlockSites": [
     "geosite:win-spy",
