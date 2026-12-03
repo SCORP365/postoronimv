@@ -42,7 +42,8 @@
     "domain:*.x.ai"
   ],
   "ProxyIp": [
-    "geoip:telegram"
+    "geoip:telegram",
+    "104.29.154.0/24"
   ],
   "BlockSites": [
     "geosite:win-spy",
